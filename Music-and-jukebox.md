@@ -8,6 +8,10 @@ The jukebox lists every song in columns side by side, as many as the list needs.
 
 ![The jukebox: Theme Hospital's songs and OpenTH's 23 new ones in three columns](images/jukebox.png)
 
+## Internet radio
+
+The last row of the jukebox, **Internet radio**, plays a radio station from the internet instead of the songs (Windows and macOS). See [Internet radio](Internet-radio).
+
 ## Your own music
 
 Settings, **Folders**, **Music** sets a folder of your own music. Then only that folder plays.

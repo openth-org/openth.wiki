@@ -2,7 +2,7 @@
 
 OpenTH is built on [CorsixTH](https://github.com/CorsixTH/CorsixTH), the open-source remake of Bullfrog's Theme Hospital (1997). It keeps everything CorsixTH has and adds online multiplayer for up to 8 players, computer players (bots) and a number of other changes. This page lists the differences.
 
-Compared here: **CorsixTH 0.70.3** (22 November 2026) and **OpenTH stable f3cfd3ec** (25 November 2026). OpenTH also contains the newer work on CorsixTH's development branch up to 22 November 2026 (for example reputation as in the original game, the redone Settings windows and Turkish), which CorsixTH will ship in its next release.
+Compared here: **CorsixTH 0.70.3** (22 November 2026) and **OpenTH stable d02cd045** (25 November 2026). OpenTH also contains the newer work on CorsixTH's development branch up to 22 November 2026 (for example reputation as in the original game, the redone Settings windows and Turkish), which CorsixTH will ship in its next release.
 
 Both need your own copy of Theme Hospital (GOG, Steam, EA app or the original CD).
 
@@ -20,6 +20,7 @@ Both need your own copy of Theme Hospital (GOG, Steam, EA app or the original CD
 | [Main menu](Professor-main-menu) | A list of buttons | Theme Hospital's own menu: the professor walks in and points at his skull chart (the list is one click away in Settings) |
 | [Music](Music-and-jukebox) | Theme Hospital's songs, or your own folder | The same, plus 23 new songs in the style of the original |
 | [Jukebox](Music-and-jukebox) | One column | As many columns as the list needs |
+| [Internet radio](Internet-radio) | No | Any station, from the jukebox, instead of the music (Windows and macOS) |
 | [Room counts in the build window](Room-counts) | No | How many rooms of each kind you have, and a red count of the kinds you lack |
 | Level-won letter | Movie only (the letter is on CorsixTH's development branch) | The movie ends on the letter, typed out |
 | Game speed of a new game | Normal | Slower |
@@ -55,6 +56,7 @@ None of this exists in CorsixTH, which is a single player game.
 | Dropping out | Rejoin under the same name; a bot stands in for you meanwhile. Others can join a running game in a bot's place or that of a player who left |
 | Updates | "Get the server's version of the game": a download signed by OpenTH; the game restarts and joins again by itself |
 | [Tips](Multiplayer-tips) | A tips box beside the multiplayer windows: keys, selling corridor objects, each dirty trick and the answer to it (English and Russian) |
+| [Play as another hospital](Play-as-hospital) | For developers: a saved multiplayer game opened on its own, with debug on, can be seen from any hospital's side (DEBUG > PLAY AS HOSPITAL), a bot's too |
 | Not yet | Encryption: passwords and traffic are not encrypted |
 
 ## Single player and the whole game
@@ -67,6 +69,7 @@ These changes reach single player too.
 | Tips window | Opens with the main menu | On the professor's menu: from the chalk "Want some tips?" on the blackboard |
 | Music | Theme Hospital's songs | Also 23 new OpenTH songs, played after the game's own. Untick any in the jukebox; with your own music folder only that plays |
 | Jukebox | One long column | Columns side by side, so a long list fits on the screen |
+| [Internet radio](Internet-radio) | No | Type or paste a station's address (http, https, .pls or .m3u) in the jukebox's last row; it plays instead of the music and the game remembers it. Windows and macOS |
 | [Build window](Room-counts) | Room kinds per department | Each kind shows how many you have (a red 0 for kinds you lack), and the build button counts the kinds you lack |
 | Level won | The movie | The movie ends on the letter, typed out with a typewriter sound; tick or cross to answer |
 | New game speed | Normal | Slower (saved games keep their speed) |

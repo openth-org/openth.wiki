@@ -22,11 +22,13 @@ The whole game:
 
 - **[The professor's main menu](Professor-main-menu)**: Theme Hospital's own menu, and where each item is
 - **[Music and the jukebox](Music-and-jukebox)**: 23 new songs, and a jukebox in columns
+- **[Internet radio](Internet-radio)**: any radio station in the jukebox, instead of the music
 - **[Room counts in the build window](Room-counts)**: what your hospital still lacks, at a glance
 
 Reference:
 
 - **[Keyboard shortcuts](Keyboard-shortcuts)**: every key, the multiplayer ones first
+- **[Play as another hospital](Play-as-hospital)**: for developers, a saved multiplayer game seen from any hospital's side, a bot's too
 
 ## Elsewhere
 
