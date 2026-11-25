@@ -24,6 +24,10 @@ The whole game:
 - **[Music and the jukebox](Music-and-jukebox)**: 23 new songs, and a jukebox in columns
 - **[Room counts in the build window](Room-counts)**: what your hospital still lacks, at a glance
 
+Reference:
+
+- **[Keyboard shortcuts](Keyboard-shortcuts)**: every key, the multiplayer ones first
+
 ## Elsewhere
 
 - **Download:** [openth.org/download](https://openth.org/download)
