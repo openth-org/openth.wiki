@@ -1,5 +1,3 @@
-# Bots and assistants
-
 Bots are computer players run by the server. They take the places nobody plays, so a game of 8 needs only one person.
 
 ## Adding a bot

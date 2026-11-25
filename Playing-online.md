@@ -1,5 +1,3 @@
-# Playing online
-
 Up to 8 players play one game together over the internet: people, and bots for the places nobody takes.
 
 ## 1. Connect to a server

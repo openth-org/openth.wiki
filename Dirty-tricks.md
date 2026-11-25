@@ -1,5 +1,3 @@
-# Dirty tricks
-
 In a race you can pay to make a rival's life harder. The host switches tricks on or off in the room's **Game options**.
 
 ## Playing a trick

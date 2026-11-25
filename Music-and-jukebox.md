@@ -1,5 +1,3 @@
-# Music and the jukebox
-
 OpenTH comes with 23 new songs written in the style of Theme Hospital's music. They play after the game's own songs, in single player and multiplayer.
 
 Waiting Room Shuffle, Cured at Last, VIP Visit, Everest Base Camp, Bedside Funk, Nurse in Distress, Earthquake!, Ward Round, Little Kicks, Handyman on the Job, Rat Patrol, Late Rounds Blues, Breaking Machinery, Rat Race Derby, Coffee Break, Recovery Room, Infections Galore, Operating Theatre, Research Breakthrough, Last Goodbye, No Time to Rest, Grand Opening, Too Much Pressure.

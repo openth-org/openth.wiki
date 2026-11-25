@@ -1,5 +1,3 @@
-# Land auctions
-
 In a game with several hospitals, a plot that more than one hospital could want goes to auction instead of to the first buyer. The host chooses in the room's **Game options**: auctions for contested plots (bordering more than one hospital's land), for every plot, or off.
 
 ## How an auction starts

@@ -1,5 +1,3 @@
-# Trading and chat
-
 ## Trading with other hospitals
 
 MULTIPLAYER > TRADE WITH OTHER PLAYERS opens the trade window. **Previous** and **Next** pick the hospital. You can:

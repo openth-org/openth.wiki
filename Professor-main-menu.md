@@ -1,5 +1,3 @@
-# The professor's main menu
-
 OpenTH shows Theme Hospital's own main menu: the professor walks in, points at the skull chart, and walks off again when you start a game or quit. A click skips his walk. It uses the movies and pictures of your own Theme Hospital copy.
 
 | Point at | To |
