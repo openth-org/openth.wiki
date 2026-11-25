@@ -87,6 +87,6 @@ These changes reach single player too.
 
 ## Shared work
 
-OpenTH follows CorsixTH's development branch and sends fixes back: the level-won letter, a macOS movie crash fix and a piece of technical groundwork are already merged into CorsixTH and will be in its next release. In turn, CorsixTH's development branch has a few changes from after 22 November 2026 that OpenTH does not have yet, such as clicking to skip the level-won movie.
+OpenTH follows CorsixTH's development branch and sends fixes back: the level-won letter, a macOS movie crash fix and a piece of technical groundwork are already merged into CorsixTH and will be in its next release. In turn, CorsixTH's development branch has a few changes from after 22 November 2026 that OpenTH does not have yet, such as clicking to skip the level-won movie. We inspire each other and are equally committed to bug fixing.
 
 *Last checked: 25 November 2026.*
