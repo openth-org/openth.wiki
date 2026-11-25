@@ -12,11 +12,11 @@ Both need your own copy of Theme Hospital (GOG, Steam, EA app or the original CD
 |---|---|---|
 | Single player campaign and custom levels | Yes | Yes, the same |
 | Online multiplayer | No | Yes, 2 to 8 players over the internet or a LAN |
-| Ways to play together | | One shared hospital, a hospital each as a team (co-op), or a race |
-| Computer players in multiplayer | | Bots at three levels (easy, normal, hard) for empty places |
-| Dirty tricks against rivals | | 9 tricks, 3 levels each |
-| Land auctions | | Yes, with a gavel and a countdown |
-| Servers | | EU1 (Helsinki), US1 (New Jersey), EU2 (test builds), or your own |
+| Ways to play together | N/A | One shared hospital, a hospital each as a team (co-op), or a race |
+| Computer players in multiplayer | N/A | Bots at three levels (easy, normal, hard) for empty places |
+| Dirty tricks against rivals | N/A | 9 tricks, 3 levels each |
+| Land auctions | N/A | Yes, with a gavel and a countdown |
+| Servers | N/A | EU1 (Helsinki), US1 (New Jersey), EU2 (test builds), or your own (more added on request) |
 | Main menu | A list of buttons | Theme Hospital's own menu: the professor walks in and points at his skull chart (the list is one click away in Settings) |
 | Music | Theme Hospital's songs, or your own folder | The same, plus 23 new songs in the style of the original |
 | Jukebox | One column | As many columns as the list needs |
