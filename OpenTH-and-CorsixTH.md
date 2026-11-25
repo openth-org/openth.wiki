@@ -11,16 +11,16 @@ Both need your own copy of Theme Hospital (GOG, Steam, EA app or the original CD
 | | CorsixTH 0.70.3 | OpenTH |
 |---|---|---|
 | Single player campaign and custom levels | Yes | Yes, the same |
-| Online multiplayer | No | Yes, 2 to 8 players over the internet or a LAN |
+| [Online multiplayer](Playing-online) | No | Yes, 2 to 8 players over the internet or a LAN |
 | Ways to play together | N/A | One shared hospital, a hospital each as a team (co-op), or a race |
-| Computer players in multiplayer | N/A | Bots at three levels (easy, normal, hard) for empty places |
-| Dirty tricks against rivals | N/A | 9 tricks, 3 levels each |
-| Land auctions | N/A | Yes, with a gavel and a countdown |
+| [Computer players in multiplayer](Bots-and-assistants) | N/A | Bots at three levels (easy, normal, hard) for empty places |
+| [Dirty tricks against rivals](Dirty-tricks) | N/A | 9 tricks, 3 levels each |
+| [Land auctions](Land-auctions) | N/A | Yes, with a gavel and a countdown |
 | Servers | N/A | EU1 (Helsinki), US1 (New Jersey), EU2 (test builds), or your own (more added on request) |
-| Main menu | A list of buttons | Theme Hospital's own menu: the professor walks in and points at his skull chart (the list is one click away in Settings) |
-| Music | Theme Hospital's songs, or your own folder | The same, plus 23 new songs in the style of the original |
-| Jukebox | One column | As many columns as the list needs |
-| Room counts in the build window | No | How many rooms of each kind you have, and a red count of the kinds you lack |
+| [Main menu](Professor-main-menu) | A list of buttons | Theme Hospital's own menu: the professor walks in and points at his skull chart (the list is one click away in Settings) |
+| [Music](Music-and-jukebox) | Theme Hospital's songs, or your own folder | The same, plus 23 new songs in the style of the original |
+| [Jukebox](Music-and-jukebox) | One column | As many columns as the list needs |
+| [Room counts in the build window](Room-counts) | No | How many rooms of each kind you have, and a red count of the kinds you lack |
 | Level-won letter | Movie only (the letter is on CorsixTH's development branch) | The movie ends on the letter, typed out |
 | Game speed of a new game | Normal | Slower |
 | Updates | Download each release | Multiplayer: the game downloads the server's version by itself |
@@ -38,23 +38,23 @@ None of this exists in CorsixTH, which is a single player game.
 | Races | Everyone for themselves, team against team, or team mates sharing one hospital against another team. Up to 4 teams |
 | Levels for several hospitals | 10, among them MOUNT EVEREST (6 hospitals), TEAM TOWN and CROSSROADS (8 hospitals, maps by Matroftt) |
 | Goals | Checked every month; the winner can play on |
-| Lobby | Rooms with passwords, a level browser with map previews, chat before the game, a map of who plays where, starting with a seat empty |
+| [Lobby](Playing-online) | Rooms with passwords, a level browser with map previews, chat before the game, a map of who plays where, starting with a seat empty |
 | Game options for the room | Land auctions (contested plots, every plot, or off), dirty tricks, research sharing, allied bots building, rat attacks |
 | Colours and teams | 8 colours: patients wear their hospital's colour, with a bar of it at their feet. Same colour = one hospital, same team = win together |
-| Bots | Run by the server. Easy, normal (the default, no cheats) or hard (cheats a little). They research, build, hire, train, borrow, bid at auctions, play dirty tricks and chat. Normal and hard bots learn hospital layouts from expert players' games |
+| [Bots](Bots-and-assistants) | Run by the server. Easy, normal (the default, no cheats) or hard (cheats a little). They research, build, hire, train, borrow, bid at auctions, play dirty tricks and chat. Normal and hard bots learn hospital layouts from expert players' games |
 | A bot on your team | Takes requests in the chat ("Agnes, build a psychiatry") and runs your hospital while you are away |
-| Assistant | A bot that helps in your own hospital without taking a place; you choose its jobs (MULTIPLAYER > ASSISTANT) |
-| Dirty tricks (races) | Evil handyman, epidemic, emergency, rat attack, headhunter, broken boiler, smear campaign, espionage, and the original game's litter bomb. Stronger levels unlock month by month |
-| Land auctions | A plot next to another hospital's land goes to auction; the game stands still, and you can borrow while bidding |
-| Trading | Send or ask for money, offer staff (free or for a price), refer patients, share research, hand plots to an ally |
+| [Assistant](Bots-and-assistants#assistants) | A bot that helps in your own hospital without taking a place; you choose its jobs (MULTIPLAYER > ASSISTANT) |
+| [Dirty tricks](Dirty-tricks) (races) | Evil handyman, epidemic, emergency, rat attack, headhunter, broken boiler, smear campaign, espionage, and the original game's litter bomb. Stronger levels unlock month by month |
+| [Land auctions](Land-auctions) | A plot next to another hospital's land goes to auction; the game stands still, and you can borrow while bidding |
+| [Trading](Trading-and-chat) | Send or ask for money, offer staff (free or for a price), refer patients, share research, hand plots to an ally |
 | Looking at others | N for the next hospital, Shift+N to go home; the Players window shows each hospital's team, ping, value, balance and reputation |
-| Chat | To everybody, your team or one player |
+| [Chat](Trading-and-chat#chat) | To everybody, your team or one player |
 | Speed and pause | Pause is instant for everybody; a new speed is put to a vote. Faxes and questions do not stop the game for others |
 | Saving | Save a multiplayer game (Shift+S saves everybody's) and continue it later from the lobby |
 | Out-of-sync games | The server runs its own copy of every game and quietly repairs a game that differs |
 | Dropping out | Rejoin under the same name; a bot stands in for you meanwhile. Others can join a running game in a bot's place or that of a player who left |
 | Updates | "Get the server's version of the game": a download signed by OpenTH; the game restarts and joins again by itself |
-| Tips | A tips box beside the multiplayer windows: keys, selling corridor objects, each dirty trick and the answer to it (English and Russian) |
+| [Tips](Multiplayer-tips) | A tips box beside the multiplayer windows: keys, selling corridor objects, each dirty trick and the answer to it (English and Russian) |
 | Not yet | Encryption: passwords and traffic are not encrypted |
 
 ## Single player and the whole game
@@ -67,7 +67,7 @@ These changes reach single player too.
 | Tips window | Opens with the main menu | On the professor's menu: from the chalk "Want some tips?" on the blackboard |
 | Music | Theme Hospital's songs | Also 23 new OpenTH songs, played after the game's own. Untick any in the jukebox; with your own music folder only that plays |
 | Jukebox | One long column | Columns side by side, so a long list fits on the screen |
-| Build window | Room kinds per department | Each kind shows how many you have (a red 0 for kinds you lack), and the build button counts the kinds you lack |
+| [Build window](Room-counts) | Room kinds per department | Each kind shows how many you have (a red 0 for kinds you lack), and the build button counts the kinds you lack |
 | Level won | The movie | The movie ends on the letter, typed out with a typewriter sound; tick or cross to answer |
 | New game speed | Normal | Slower (saved games keep their speed) |
 | Text | Unicode font | A smoother Unicode font sized to each window; names in other alphabets work everywhere |
