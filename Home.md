@@ -6,6 +6,7 @@ OpenTH is Theme Hospital with online multiplayer for up to 8 players, built on [
 
 - **[OpenTH and CorsixTH compared](OpenTH-and-CorsixTH)**: everything OpenTH adds or changes, side by side.
 - **[How to play](https://github.com/openth-org/openth/blob/master/docs/multiplayer/PLAYING.md)**: the full multiplayer guide (rooms, co-op, races, trading, saving, what to do if something goes wrong).
+- **[Multiplayer FAQ](Multiplayer-FAQ)**: short answers to what new players ask most (versions, connecting, co-op, saving, bugs).
 
 ## Features, with pictures
 
@@ -29,6 +30,18 @@ Reference:
 
 - **[Keyboard shortcuts](Keyboard-shortcuts)**: every key, the multiplayer ones first
 - **[Play as another hospital](Play-as-hospital)**: for developers, a saved multiplayer game seen from any hospital's side, a bot's too
+
+## Single player
+
+OpenTH's single player is CorsixTH's, so the [CorsixTH wiki](https://github.com/CorsixTH/CorsixTH/wiki) covers it. Its pages are written for CorsixTH and apply to OpenTH too; what OpenTH adds or changes is on [OpenTH and CorsixTH compared](OpenTH-and-CorsixTH).
+
+- **[Game Guide](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide)**: running a hospital, from the first rooms to the last level
+- **[Diseases](https://github.com/CorsixTH/CorsixTH/wiki/Diseases)**, **[Room list](https://github.com/CorsixTH/CorsixTH/wiki/Room-List)**, **[Object list](https://github.com/CorsixTH/CorsixTH/wiki/Object-List)** and **[Heating](https://github.com/CorsixTH/CorsixTH/wiki/Heating)**
+- **[Campaign guide](https://github.com/CorsixTH/CorsixTH/wiki/Campaign-Guide)** and **[Cheats](https://github.com/CorsixTH/CorsixTH/wiki/Cheats)**
+- **[Custom levels](https://github.com/CorsixTH/CorsixTH/wiki/Custom-Levels)**, the **[Map editor](https://github.com/CorsixTH/CorsixTH/wiki/Map-Editor)** and **[Custom campaigns](https://github.com/CorsixTH/CorsixTH/wiki/Custom-Campaigns)**
+- **[Configuration file](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File)** and CorsixTH's **[FAQ](https://github.com/CorsixTH/CorsixTH/wiki/Frequently-Asked-Questions)**
+
+For programmers, CorsixTH's developer pages apply too: [how to compile](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile), [coding conventions](https://github.com/CorsixTH/CorsixTH/wiki/Coding-Conventions), [Lua and C](https://github.com/CorsixTH/CorsixTH/wiki/Lua-And-C) and [debugging](https://github.com/CorsixTH/CorsixTH/wiki/Debugger-Tutorials). The multiplayer parts are on [openth.org's developers' page](https://openth.org/community/developers).
 
 ## Elsewhere
 
