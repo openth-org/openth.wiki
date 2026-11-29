@@ -22,6 +22,8 @@ A bot on your team does what you ask in the chat, for example "Agnes, build a ps
 
 ![Bots taunting each other in the chat after a rat attack](images/bot-chat.png)
 
+Each bot name has its own character, from kind Agnes to grumpy Hector: see [Bot characters](Bot-characters).
+
 ## Assistants
 
 An assistant is a bot that helps in your own hospital without taking a place. Add one in the room's **Assistants** column. In the game, MULTIPLAYER > ASSISTANT lists its jobs: building, hiring and replacing staff, answering faxes, repaying the loan, bidding at auctions, buying plots, research priorities and the heating. Untick what you want to do yourself. With **Allied bots build** off in the game options, bots on your team leave building to you.

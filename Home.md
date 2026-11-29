@@ -14,6 +14,7 @@ Multiplayer:
 
 - **[Playing online](Playing-online)**: servers, rooms, levels, colours and teams, game options
 - **[Bots and assistants](Bots-and-assistants)**: computer players at three levels, and helpers in your own hospital
+- **[Bot characters](Bot-characters)**: eight bots, eight characters, and what each is good and weak at
 - **[Dirty tricks](Dirty-tricks)**: nine tricks against a rival, and the answer to each
 - **[Land auctions](Land-auctions)**: bidding for a plot that more than one hospital wants
 - **[Trading and chat](Trading-and-chat)**: money, staff, reputation and research between hospitals
