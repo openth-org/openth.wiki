@@ -6,7 +6,7 @@ Short answers to what new players ask most. The full guide is [How to play](http
 A 64-bit Windows or Linux computer, or a Mac with Apple silicon (M1 or later) on macOS 26 or newer; your own copy of Theme Hospital; and OpenTH from [openth.org/download](https://openth.org/download). All three systems play together.
 
 **Do I have to buy Theme Hospital?**
-Yes. OpenTH uses the graphics, sounds and levels of your own copy, which is not included and must not be shared. GOG, Steam, the EA app and the old CD all work, and players with different editions play together.
+Yes. OpenTH uses the graphics, sounds and levels of your own copy, which is not included and must not be shared. GOG, Steam, the EA app and the old CD all work, and players with different editions play together. It must be the full game: the free demo is not enough for multiplayer.
 
 **Is OpenTH free?**
 Yes, and it stays free. Donations pay for the servers but buy nothing in the game: see [openth.org/donations](https://openth.org/donations).
@@ -20,13 +20,13 @@ Yes. Everybody sees the game in their own language.
 ## Connecting
 
 **It says my version is different.**
-Everybody in a game needs the same version, and a server only lets in the one it runs. Click **Get the server's version of the game**: your game downloads it, restarts and connects again by itself.
+Everybody in a game needs the same version, and a server only lets in the one it runs. Click **Get the server's version of the game**: your game downloads it, restarts and connects again by itself. If you already downloaded that version once, the game switches to it by itself.
 
 **I cannot connect at all.**
 Check that the server is online on [openth.org/play](https://openth.org/play) and that the address is right (the server buttons fill it in). The game talks to the server on port **47800** (TCP); some school and office networks block it, and then a home network or a phone hotspot works. If it still fails, tell us on [Discord](https://openth.org/discord).
 
 **My connection dropped in the middle of a game.**
-Join the same room again under the same name: you are back in your own hospital at once. Until then a bot looks after your hospital under your name.
+Join the same room again under the same name: you are back in your own hospital at once. Until then a bot looks after your hospital under your name (your [assistant](Bots-and-assistants#assistants), if you have one).
 
 ## Playing
 
@@ -40,7 +40,7 @@ The host can click an empty place to add a [bot](Bots-and-assistants), or press 
 Yes, on all of OpenTH's servers. The room list shows a running game with its free places; joining one takes over a bot's hospital or the hospital of a player who left.
 
 **How do I save and go on later?**
-**File > Save** saves on every player's computer at once, and the game saves itself at the end of every month. To go on, the host clicks **Load MP game** when making a room. Everybody gets their hospital back if they use the same name as before. (The normal Load menu does not show multiplayer saves.)
+**File > Save** saves on every player's computer at once, and the game saves itself at the end of every month. To go on, the host clicks **Load MP game** under **Start new game** in the room list. Everybody gets their hospital back if they use the same name as before, and you can add an assistant as in a new game. (The normal Load menu does not show multiplayer saves.)
 
 **The adviser said the game got out of sync and was recovered.**
 That is the server repairing a game whose computers drifted apart: everybody loads the server's copy and plays on, and people may jump a little. Please still tell us when it happens, with the time and the room name.

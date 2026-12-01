@@ -2,7 +2,7 @@
 
 OpenTH is built on [CorsixTH](https://github.com/CorsixTH/CorsixTH), the open-source remake of Bullfrog's Theme Hospital (1997). It keeps everything CorsixTH has and adds online multiplayer for up to 8 players, computer players (bots) and a number of other changes. This page lists the differences.
 
-Compared here: **CorsixTH 0.70.3** (22 November 2026) and **OpenTH stable d02cd045** (25 November 2026). OpenTH also contains the newer work on CorsixTH's development branch up to 22 November 2026 (for example reputation as in the original game, the redone Settings windows and Turkish), which CorsixTH will ship in its next release.
+Compared here: **CorsixTH 0.70.3** (22 November 2026) and **OpenTH stable 5a56a213** (30 November 2026). OpenTH also contains the newer work on CorsixTH's development branch up to 22 November 2026 (for example reputation as in the original game, the redone Settings windows and Turkish), which CorsixTH will ship in its next release.
 
 Both need your own copy of Theme Hospital (GOG, Steam, EA app or the original CD).
 
@@ -17,7 +17,9 @@ Both need your own copy of Theme Hospital (GOG, Steam, EA app or the original CD
 | [Dirty tricks against rivals](Dirty-tricks) | N/A | 9 tricks, 3 levels each |
 | [Land auctions](Land-auctions) | N/A | Yes, with a gavel and a countdown |
 | Servers | N/A | EU1 (Helsinki), US1 (New Jersey), EU2 (test builds), or your own (more added on request) |
-| [Main menu](Professor-main-menu) | A list of buttons | Theme Hospital's own menu: the professor walks in and points at his skull chart (the list is one click away in Settings) |
+| [Main menu](Professor-main-menu) | A list of buttons | Theme Hospital's own menu: the professor walks in and points at his skull chart (or a list of buttons on Argus's town picture: Settings > Customise > Main Menu) |
+| Window colour | Purple | Green, the main menu's colour |
+| Menu font | Theme Hospital's | Arcade by default; Press Start 2P, Bungee, Bungee Bold, Silkscreen or Theme Hospital's in Settings > Customise |
 | [Music](Music-and-jukebox) | Theme Hospital's songs, or your own folder | The same, plus 23 new songs in the style of the original |
 | [Jukebox](Music-and-jukebox) | One column | As many columns as the list needs |
 | [Internet radio](Internet-radio) | No | Any station, from the jukebox, instead of the music (Windows and macOS) |
@@ -39,15 +41,15 @@ None of this exists in CorsixTH, which is a single player game.
 | Races | Everyone for themselves, team against team, or team mates sharing one hospital against another team. Up to 4 teams |
 | Levels for several hospitals | 10, among them MOUNT EVEREST (6 hospitals), TEAM TOWN and CROSSROADS (8 hospitals, maps by Matroftt) |
 | Goals | Checked every month; the winner can play on |
-| [Lobby](Playing-online) | Rooms with passwords, a level browser with map previews, chat before the game, a map of who plays where, starting with a seat empty |
+| [Lobby](Playing-online) | Rooms named after their host, with passwords; a level browser with map previews; chat before the game; a map of who plays where; starting with places empty |
 | Game options for the room | Land auctions (contested plots, every plot, or off), dirty tricks, research sharing, allied bots building, rat attacks |
 | Colours and teams | 8 colours: patients wear their hospital's colour, with a bar of it at their feet. Same colour = one hospital, same team = win together |
 | [Bots](Bots-and-assistants) | Run by the server. Easy, normal (the default, no cheats) or hard (cheats a little). They research, build, hire, train, borrow, bid at auctions, play dirty tricks and chat. Normal and hard bots learn hospital layouts from expert players' games |
 | A bot on your team | Takes requests in the chat ("Agnes, build a psychiatry") and runs your hospital while you are away |
-| [Assistant](Bots-and-assistants#assistants) | A bot that helps in your own hospital without taking a place; you choose its jobs (MULTIPLAYER > ASSISTANT) |
-| [Dirty tricks](Dirty-tricks) (races) | Evil handyman, epidemic, emergency, rat attack, headhunter, broken boiler, smear campaign, espionage, and the original game's litter bomb. Stronger levels unlock month by month |
+| [Assistant](Bots-and-assistants#assistants) | A bot that helps in your own hospital without taking a place, even in a room of eight; you choose its jobs (MULTIPLAYER > ASSISTANT), and it runs your hospital when you leave |
+| [Dirty tricks](Dirty-tricks) (races) | Evil handyman, epidemic, emergency, rat attack, headhunter (you pick whom to tempt away), broken boiler, smear campaign, espionage, and the original game's litter bomb. Stronger levels unlock month by month; the adviser tells you how each trick went |
 | [Land auctions](Land-auctions) | A plot next to another hospital's land goes to auction; the game stands still, and you can borrow while bidding |
-| [Trading](Trading-and-chat) | Send or ask for money, offer staff (free or for a price), refer patients, share research, hand plots to an ally |
+| [Trading](Trading-and-chat) | Send or ask for money, offer staff (free or for a price), give reputation, refer patients, share research, hand plots to an ally |
 | Looking at others | N for the next hospital, Shift+N to go home; the Players window shows each hospital's team, ping, value, balance and reputation |
 | [Chat](Trading-and-chat#chat) | To everybody, your team or one player |
 | Speed and pause | Pause is instant for everybody; a new speed is put to a vote. Faxes and questions do not stop the game for others |
@@ -65,13 +67,15 @@ These changes reach single player too.
 
 | Feature | CorsixTH 0.70.3 | OpenTH |
 |---|---|---|
-| Main menu | A list of buttons | The professor's menu from the original game: he walks in (and walks off when you start a game or quit), points at the skull chart, and the skeleton holds the extra items (custom campaign, single scenario, map editor, Discord). Settings > Customise > Main Menu switches back to the list. Wide screens get a fill beside his movies |
+| Main menu | A list of buttons | The professor's menu from the original game: he walks in (and walks off when you start a game or quit), points his stick at the skull chart, and the skeleton holds the extra items (custom campaign, single scenario, map editor, Discord). Settings > Customise > Main Menu switches to a list of buttons on Argus's picture of a town with two hospitals. Wide screens get a fill beside his movies |
+| Windows and menus | Purple windows, the game's font | Green windows; the menus and the lobby in an arcade font (five others to pick in Settings > Customise > Menu Font) |
 | Tips window | Opens with the main menu | On the professor's menu: from the chalk "Want some tips?" on the blackboard |
 | Music | Theme Hospital's songs | Also 23 new OpenTH songs, played after the game's own. Untick any in the jukebox; with your own music folder only that plays |
 | Jukebox | One long column | Columns side by side, so a long list fits on the screen |
 | [Internet radio](Internet-radio) | No | Type or paste a station's address (http, https, .pls or .m3u) in the jukebox's last row; it plays instead of the music and the game remembers it. Windows and macOS |
 | [Build window](Room-counts) | Room kinds per department | Each kind shows how many you have (a red 0 for kinds you lack), and the build button counts the kinds you lack |
 | Level won | The movie | The movie ends on the letter, typed out with a typewriter sound; tick or cross to answer |
+| Epidemic cover-up | Nurses cannot vaccinate patients who are walking ([CorsixTH issue #3017](https://github.com/CorsixTH/CorsixTH/issues/3017)) | Argus's fix: a marked patient gets the nearest free nurse from anywhere in the hospital, walking or not, and marked patients come first |
 | New game speed | Normal | Slower (saved games keep their speed) |
 | Text | Unicode font | A smoother Unicode font sized to each window; names in other alphabets work everywhere |
 | Town map | Labels can overlap their values | Labels kept clear of their values |
@@ -92,4 +96,4 @@ These changes reach single player too.
 
 OpenTH follows CorsixTH's development branch and sends fixes back: the level-won letter, a macOS movie crash fix and a piece of technical groundwork are already merged into CorsixTH and will be in its next release. In turn, CorsixTH's development branch has a few changes from after 22 November 2026 that OpenTH does not have yet, such as clicking to skip the level-won movie. We inspire each other and are equally committed to bug fixing.
 
-*Last checked: 25 November 2026.*
+*Last checked: 1 December 2026.*

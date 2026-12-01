@@ -22,7 +22,7 @@ Multiplayer:
 
 The whole game:
 
-- **[The professor's main menu](Professor-main-menu)**: Theme Hospital's own menu, and where each item is
+- **[The professor's main menu](Professor-main-menu)**: Theme Hospital's own menu, where each item is, and how to switch to a list of buttons
 - **[Music and the jukebox](Music-and-jukebox)**: 23 new songs, and a jukebox in columns
 - **[Internet radio](Internet-radio)**: any radio station in the jukebox, instead of the music
 - **[Room counts in the build window](Room-counts)**: what your hospital still lacks, at a glance

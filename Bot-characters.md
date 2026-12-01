@@ -21,20 +21,30 @@ Each bot greets, makes small talk and answers in its own words; MULTIPLAYER > BO
 
 ## What every bot does
 
-- Opens like a person: a GP's office, a pharmacy, a general diagnosis room, then what its patients need, and more rooms of a kind where queues grow (another GP's office once more than 3 wait per office).
+- Opens like a person: a GP's office, a pharmacy, a general diagnosis room, then what its patients need, and more rooms of a kind where queues grow (another GP's office once more than 3 wait per office, up to 10).
 - Builds a room for a specialist (an operating theatre, psychiatry) as soon as patients wait for it, and asks its allies for the specialist while none is for hire.
 - Builds small rooms snug against each other, never across a corridor that would make the walk from the reception much longer, and may take down a room nobody has used for about five months.
-- Puts a radiator and a plant in every room, one staff room for every 18 staff, and keeps benches, plants and drinks machines out of the way of the corridors.
+- Puts a radiator and a plant in every room, one staff room for every 18 staff, keeps benches, plants and drinks machines out of the way of the corridors, and drinks machines at least 6 tiles apart.
 - Hires for a need, a researcher for each desk; from the fourth month it swaps weak nurses, handymen and receptionists for better ones.
 - Gives research all its points, never to specialisation.
 - Keeps the heating at medium, with radiators where patients are cold and fewer where they are hot.
-- Buys the plot nearest on foot when it runs out of floor, gives each building its own reception, and sends some patients it cannot treat to an ally.
+- Keeps all its reception desks together by the first one, so its patients have one entrance; when it runs out of floor it buys the plot nearest on foot from there.
+- Sends some patients it cannot treat to an ally, and takes every plot an ally offers it if it can pay.
 
 ## The three levels
 
 - **Easy**: plays plainly. No expert layouts, a research room later, no fire extinguishers, slower to find a litter bomb, fewer dirty tricks and only small litter bombs.
-- **Normal** (the default): plays like an expert, without help. It builds by expert players' layouts, opens a research room after its first three rooms and researches mostly cures for two years.
-- **Hard**: a normal bot with hidden help while only bots run its hospital: $3,000 and a little reputation a month, a fifth more hospital value towards the goals, only every second death counted, and higher bids at land auctions. The help stops once a person takes over.
+- **Normal** (the default): plays like an expert, without help. It builds by expert players' layouts and opens a research room after its first three rooms.
+- **Hard**: a normal bot with hidden help while only bots run its hospital: $3,000 and a little reputation a month, a fifth more hospital value towards the goals, only every second death counted, and higher bids at land auctions. The help stops once a person takes over. Its research room is bigger, with three researchers; on EU1 and US1 most of its research goes to cures in its first two years.
+
+## New on EU2's test server
+
+These bot changes run on EU2 since 30 November 2026 and come to EU1 and US1 later:
+
+- A bot running its own hospital puts down its reception desk on day one and opens as soon as a receptionist sits there.
+- Once a week it sends a free doctor (consultants first) to a GP's office that has a queue and no doctor; up to 14 GP's offices.
+- Research like an expert: 10% improvements, 50% drugs and 40% for diagnosis and cure equipment in turn; once all equipment is found, 20% improvements and 80% drugs.
+- When the level asks for a hospital value and the bot is short of it (after about four months, with half its money goal reached), it buys plots, builds a decontamination room and puts an atom analyser and a computer into its research department.
 
 Where the server has its AI helper switched on, normal and hard bots also ask it for advice and chat answers, in their own character. Easy bots never ask it. Without it, every bot still plays and talks in character.
 
