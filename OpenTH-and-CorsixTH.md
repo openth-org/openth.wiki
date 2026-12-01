@@ -2,7 +2,7 @@
 
 OpenTH is built on [CorsixTH](https://github.com/CorsixTH/CorsixTH), the open-source remake of Bullfrog's Theme Hospital (1997). It keeps everything CorsixTH has and adds online multiplayer for up to 8 players, computer players (bots) and a number of other changes. This page lists the differences.
 
-Compared here: **CorsixTH 0.70.3** (22 November 2026) and **OpenTH stable 5a56a213** (30 November 2026). OpenTH also contains the newer work on CorsixTH's development branch up to 22 November 2026 (for example reputation as in the original game, the redone Settings windows and Turkish), which CorsixTH will ship in its next release.
+Compared here: **CorsixTH 0.70.3** (22 November 2026) and **OpenTH stable 607e843e** (1 December 2026). OpenTH also contains the newer work on CorsixTH's development branch up to 22 November 2026 (for example reputation as in the original game, the redone Settings windows and Turkish), which CorsixTH will ship in its next release.
 
 Both need your own copy of Theme Hospital (GOG, Steam, EA app or the original CD).
 
@@ -73,7 +73,7 @@ These changes reach single player too.
 | Music | Theme Hospital's songs | Also 23 new OpenTH songs, played after the game's own. Untick any in the jukebox; with your own music folder only that plays |
 | Jukebox | One long column | Columns side by side, so a long list fits on the screen |
 | [Internet radio](Internet-radio) | No | Type or paste a station's address (http, https, .pls or .m3u) in the jukebox's last row; it plays instead of the music and the game remembers it. Windows and macOS |
-| [Build window](Room-counts) | Room kinds per department | Each kind shows how many you have (a red 0 for kinds you lack), and the build button counts the kinds you lack |
+| [Build window](Room-counts) | Room kinds per department | Each kind shows how many you have (a red 0 for kinds you lack), and the build button counts the kinds you lack; a green tick on the research button once everything is researched |
 | Level won | The movie | The movie ends on the letter, typed out with a typewriter sound; tick or cross to answer |
 | Epidemic cover-up | Nurses cannot vaccinate patients who are walking ([CorsixTH issue #3017](https://github.com/CorsixTH/CorsixTH/issues/3017)) | Argus's fix: a marked patient gets the nearest free nurse from anywhere in the hospital, walking or not, and marked patients come first |
 | New game speed | Normal | Slower (saved games keep their speed) |
