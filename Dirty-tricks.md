@@ -2,7 +2,7 @@ In a race you can pay to make a rival's life harder. The host switches tricks on
 
 ## Playing a trick
 
-MULTIPLAYER > DIRTY TRICKS opens the window. **Previous** and **Next** at the top pick the rival; its name shows on its colour. Each trick has three levels. Click a level: the box below says what it does, and the game asks whether to play it on that rival for that price, yes or no. Espionage, the headhunter and the litter bomb go on to a window of their own instead (what to steal, whom to tempt away, where to put the bomb). You pay when it is done, and the rival never learns who sent it. (On EU1 and US1, until the next stable release: click a level once to read it, and again to buy it.) The stronger levels unlock month by month during the first year (the litter bomb has all three from the start).
+MULTIPLAYER > DIRTY TRICKS opens the window. **Previous** and **Next** at the top pick the rival; its name shows on its colour. Each trick has three levels. Click a level: the box below says what it does, and the game asks whether to play it on that rival for that price, yes or no. Espionage, the headhunter and the litter bomb go on to a window of their own instead (what to steal, whom to tempt away, where to put the bomb). You pay when it is done, and the rival never learns who sent it. The stronger levels unlock month by month during the first year (the litter bomb has all three from the start).
 
 | Trick | What happens to the rival |
 |---|---|

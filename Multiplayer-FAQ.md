@@ -40,16 +40,16 @@ The host can click an empty place to add a [bot](Bots-and-assistants), or press 
 Yes, on all of OpenTH's servers. The room list shows a running game with its free places; joining one takes over a bot's hospital or the hospital of a player who left.
 
 **How do I save and go on later?**
-**File > Save** saves on every player's computer at once, and the game saves itself at the end of every month. On EU2's test build every game reports back once it has written the file, and everybody then sees "Every player's game has saved it" with the names. To go on, the host clicks **Load MP game** under **Start new game** in the room list. Everybody gets their hospital back if they use the same name as before, and you can add an assistant as in a new game. (The normal Load menu does not show multiplayer saves.)
+**File > Save** saves on every player's computer at once, and the game saves itself at the end of every month. Every game reports back once it has written the file, and everybody then sees "Every player's game has saved it" with the names. To go on, the host clicks **Load MP game** under **Start new game** in the room list. Everybody gets their hospital back if they use the same name as before; anybody can also click their colour button in the room and pick another saved hospital that no other player has. You can add an assistant as in a new game. (The normal Load menu does not show multiplayer saves.)
 
 **Do all hospitals hire from the same people?**
-By default every hospital has its own list: each month the same people as the others', under other names, so hiring takes nobody away from another hospital. On EU2's test build the host can choose **One list** under **Staff** in the room's **Game options**: then whoever hires somebody first gets them.
+By default every hospital has its own list: each month the same people as the others', under other names, so hiring takes nobody away from another hospital. The host can choose **One list** under **Staff** in the room's **Game options**: then whoever hires somebody first gets them.
 
 **Patients come much faster than in single player.**
-In single player the town's patients are shared with three computer hospitals, so your hospital gets a quarter of them. In multiplayer each hospital used to get all of them: four times as many. On EU2's test build the host picks the pace under **Patients** in **Game options**: **Calm** (as in single player), **Busy** (twice as many, the default) or **Battle** (four times). The game speed helps too: new games start at **Slower**, and the players can vote for another speed.
+In single player the town's patients are shared with three computer hospitals, so your hospital gets a quarter of them. In multiplayer each hospital used to get all of them: four times as many. Now the host picks the pace under **Patients** in **Game options**: **Calm** (as in single player), **Busy** (twice as many, the default) or **Battle** (four times). The game speed helps too: new games start at **Slower**, and the players can vote for another speed.
 
 **What are the coloured bars under other players' people?**
-Player colour tags, so you can tell whose staff and patients are whose. MULTIPLAYER > PLAYER COLOURS turns them on for everybody's people, only the other players', or off. On EU2's test build they are off by default (they were taken for health bars), and the game remembers your choice.
+Player colour tags, so you can tell whose staff and patients are whose. MULTIPLAYER > PLAYER COLOURS turns them on for everybody's people, only the other players', or off. They are off by default (they were taken for health bars), and the game remembers your choice.
 
 **Where is the heat map?**
 In the town map (F4): its radiator button colours your hospital's floor from cold to hot, so you see where radiators are missing. The +/- buttons under it set the heating.
@@ -57,13 +57,13 @@ In the town map (F4): its radiator button colours your hospital's floor from col
 ![The town map with the radiator button's tooltip: Radiators and the heat map: the floor shows the warm and cold spots](images/townmap-heat-tip.png)
 
 **I get "This action isn't available in multiplayer".**
-Some things would change the game on your computer only: loading a game, restarting, quick loading and the cheats. On EU2's test build right-clicking a room's own furniture (a desk, a machine) or another hospital's things does nothing, as in single player, instead of showing that message.
+Some things would change the game on your computer only: loading a game, restarting, quick loading and the cheats. Right-clicking a room's own furniture (a desk, a machine) or another hospital's things does nothing, as in single player, instead of showing that message.
 
 **The adviser said the game got out of sync and was recovered.**
 That is the server repairing a game whose computers drifted apart: everybody loads the server's copy and plays on, and people may jump a little. Please still tell us when it happens, with the time and the room name.
 
 **Is the room password safe?**
-Passwords and game traffic are not encrypted yet, so do not use a password you use anywhere else. On EU2's test build the password box shows stars (with a **Show** button), so streams and videos do not give it away.
+Passwords and game traffic are not encrypted yet, so do not use a password you use anywhere else. The password box shows stars (with a **Show** button), so streams and videos do not give it away.
 
 ## Help and more
 

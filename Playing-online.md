@@ -32,6 +32,10 @@ Each place has a **colour** and a **team**. The same colour plays one hospital t
 
 ![Janos's room with three bots: the colour menu open, Red with Bot Agnes, Purple with Bot Bertie, White with Bot Clive, Green, Blue, Teal and Black free](images/colour-menu.png)
 
+In a continued game (**Load MP game**) the colour button lists the saved hospitals instead: each with its colour, its name and who has it now. Pick any that no other player has; a bot there moves to another one. Without a pick you get the hospital saved under your name.
+
+![Lena's continued game: Janos's colour menu lists the saved hospitals, Yellow: JANOS (with Janos), Red: BOT AGNES, Purple: BOT BERTIE and the others](images/saved-hospital-menu.png)
+
 The host clicks an empty place to add a [bot](Bots-and-assistants) and right-clicks a bot to pick its level. Beside each person the **Assistant** column says **no** or **yes**: click it to add an assistant, a bot that helps in your own hospital and takes no place (the host can add one for anybody).
 
 **Game options** (the host) sets land auctions (contested plots, every plot, or off), dirty tricks in races, research sharing, whether allied bots build, rat attacks, and two more:
@@ -42,7 +46,5 @@ The host clicks an empty place to add a [bot](Bots-and-assistants) and right-cli
 When everybody is ready, the host clicks **Start game**.
 
 ![A room's game options: land auctions, dirty tricks, research sharing, allied bots, rat attacks, Patients (Calm, Busy, Battle) and Staff (Own lists, One list)](images/room-options.png)
-
-*The hidden password, the colour menu, the player button above the map, Patients and Staff are in the test build on EU2 (since 4 December 2026); EU1 and US1 get them with the next stable release. There every hospital gets four times a single player hospital's patients, as with Battle.*
 
 See also: [Bots and assistants](Bots-and-assistants), [Trading and chat](Trading-and-chat), [Dirty tricks](Dirty-tricks), [Land auctions](Land-auctions).
