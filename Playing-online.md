@@ -14,22 +14,35 @@ The list shows the rooms on the server, four at a time (a scrollbar appears when
 
 To start a game of your own, click **Select level** under **Start new game**, or **Load MP game** to continue a saved multiplayer game. Your choice fills that row, with an **x** to choose again. Type a password if you like and click **Create**. The room is named after you ("Janos's room") and has as many places as its map has hospitals.
 
-![The room list on EU2 with Janos's room, and Start new game: Select level, Load MP game, a password](images/room-list.png)
+The password shows as stars, so streams and videos do not give it away; **Show** displays it as you typed it.
+
+![The room list on EU2, and Start new game: level 4 RUMBLETOWN chosen, the password as stars with a Show button](images/room-list.png)
 
 ## 3. Choose the level
 
 **Several hospitals** lists the 10 levels where each hospital has its own land, with a map of the starting plots (coloured) and the plots for sale (grey), the money, the goals and the briefing. **One shared hospital** lists the campaign levels, where everybody builds the same hospital. **Choose** (bottom left) takes the level, **Back** (bottom right) leaves it.
 
-![The level browser: Cutthroat for 4 players, with its map, goals and briefing](images/level-browser.png)
+Each number of players has its own map. The button right above the map picks which one you see: click it for more players, right-click for fewer. Beside the map: its size in tiles, how many hospitals start on it and how many plots are for sale. Theme Hospital's own maps lay out the town differently for 2, 3 and 4 players; OpenTH's bigger maps (CROSSROADS, MOUNT EVEREST) are one town where the plots of the missing players are for sale.
+
+![The level browser: RUMBLETOWN for 4 players, with the player button above the map, its size and plots, the goals and the briefing](images/level-browser.png)
 
 ## 4. In the room
 
-Each place has a **colour** and a **team**. The same colour plays one hospital together; the same team wins together. Different teams race each other. Click your colour or your team button for the next one (right-click the team for the one before); the host can change anybody's, bots' too. The line under the places says what the room makes now, for example "Co-op" or "Race: everyone for themselves".
+Each place has a **colour** and a **team**. The same colour plays one hospital together; the same team wins together. Different teams race each other. Everybody changes only their own colour and team; the host also sets the bots'. Click your colour button for a menu of the eight colours, which shows who has each one: picking a colour somebody has means sharing their hospital. Click your team button for the next team, right-click for the one before; if you share a hospital, a new team gives you a colour of your own. The line under the places says what the room makes now, for example "Co-op" or "Race: everyone for themselves".
+
+![Janos's room with three bots: the colour menu open, Red with Bot Agnes, Purple with Bot Bertie, White with Bot Clive, Green, Blue, Teal and Black free](images/colour-menu.png)
 
 The host clicks an empty place to add a [bot](Bots-and-assistants) and right-clicks a bot to pick its level. Beside each person the **Assistant** column says **no** or **yes**: click it to add an assistant, a bot that helps in your own hospital and takes no place (the host can add one for anybody).
 
-**Game options** (the host) sets land auctions (contested plots, every plot, or off), dirty tricks in races, research sharing, whether allied bots build, and rat attacks. When everybody is ready, the host clicks **Start game**.
+**Game options** (the host) sets land auctions (contested plots, every plot, or off), dirty tricks in races, research sharing, whether allied bots build, rat attacks, and two more:
 
-![A room's game options: land auctions, dirty tricks, research sharing, allied bots, rat attacks](images/room-options.png)
+- **Patients**: how many come to each hospital. **Calm** is as many as a single player hospital gets (in single player the town's patients are shared with three computer hospitals), **Busy** (the default) twice as many, **Battle** four times as many: a hectic race.
+- **Staff**: **Own lists** (the default) gives every hospital its own list of people to hire, each month the same people under other names, so it is fair and hiring takes nobody from another hospital. **One list** puts all hospitals on one list: whoever hires somebody first gets them, and the others see the next one.
+
+When everybody is ready, the host clicks **Start game**.
+
+![A room's game options: land auctions, dirty tricks, research sharing, allied bots, rat attacks, Patients (Calm, Busy, Battle) and Staff (Own lists, One list)](images/room-options.png)
+
+*The hidden password, the colour menu, the player button above the map, Patients and Staff are in the test build on EU2 (since 4 December 2026); EU1 and US1 get them with the next stable release. There every hospital gets four times a single player hospital's patients, as with Battle.*
 
 See also: [Bots and assistants](Bots-and-assistants), [Trading and chat](Trading-and-chat), [Dirty tricks](Dirty-tricks), [Land auctions](Land-auctions).

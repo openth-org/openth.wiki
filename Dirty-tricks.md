@@ -2,7 +2,7 @@ In a race you can pay to make a rival's life harder. The host switches tricks on
 
 ## Playing a trick
 
-MULTIPLAYER > DIRTY TRICKS opens the window. **Previous** and **Next** at the top pick the rival; its name shows on its colour. Each trick has three levels. Click a level once to read what it does, and again to buy it. You pay when it is done, and the rival never learns who sent it. The stronger levels unlock month by month during the first year (the litter bomb has all three from the start).
+MULTIPLAYER > DIRTY TRICKS opens the window. **Previous** and **Next** at the top pick the rival; its name shows on its colour. Each trick has three levels. Click a level: the box below says what it does, and the game asks whether to play it on that rival for that price, yes or no. Espionage, the headhunter and the litter bomb go on to a window of their own instead (what to steal, whom to tempt away, where to put the bomb). You pay when it is done, and the rival never learns who sent it. (On EU1 and US1, until the next stable release: click a level once to read it, and again to buy it.) The stronger levels unlock month by month during the first year (the litter bomb has all three from the start).
 
 | Trick | What happens to the rival |
 |---|---|
@@ -17,6 +17,8 @@ MULTIPLAYER > DIRTY TRICKS opens the window. **Previous** and **Next** at the to
 | Litter bomb | The original game's litter bomb, planted in their corridor |
 
 ![The dirty tricks window against Bot Clive: nine tricks at three levels with their prices, and what the evil handyman does at level 1](images/tricks-handyman.png)
+
+![Before buying: Play Evil handyman (L1) on BOT AGNES for $4000? A cross and a tick](images/tricks-question.png)
 
 ![The headhunter: pick whom to tempt away from Bot Clive's hospital, then Send](images/headhunter.png)
 
