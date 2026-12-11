@@ -14,6 +14,9 @@ Yes, and it stays free. Donations pay for the servers but buy nothing in the gam
 **Which server should I pick?**
 **EU1** (Europe) and **US1** (North America) run the stable release; **EU2** runs the newest test build. Pick the one nearest to you and your friends. [openth.org/play](https://openth.org/play) shows which are online.
 
+**Where do I find people to play with?**
+On OpenTH's [Discord](https://openth.org/discord): players arrange games there. The Multiplayer window has a button and a line that open it. Until somebody comes, bots can take the empty places (see "We are not enough players" below).
+
 **Can I play with people who use another game language?**
 Yes. Everybody sees the game in their own language.
 

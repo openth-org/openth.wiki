@@ -2,7 +2,7 @@
 
 OpenTH is built on [CorsixTH](https://github.com/CorsixTH/CorsixTH), the open-source remake of Bullfrog's Theme Hospital (1997). It keeps everything CorsixTH has and adds online multiplayer for up to 8 players, computer players (bots) and a number of other changes. This page lists the differences.
 
-Compared here: **CorsixTH 0.70.3** (22 November 2026) and **OpenTH stable 300d60b7** (5 December 2026). OpenTH also contains the newer work on CorsixTH's development branch up to 22 November 2026 (for example reputation as in the original game, the redone Settings windows and Turkish), which CorsixTH will ship in its next release.
+Compared here: **CorsixTH 0.70.3** (22 November 2026) and **OpenTH 1.6.0** (stable build 305e85d6, 11 December 2026). OpenTH also contains the newer work on CorsixTH's development branch up to 22 November 2026 (for example reputation as in the original game, the redone Settings windows and Turkish), which CorsixTH will ship in its next release.
 
 Both need your own copy of Theme Hospital (GOG, Steam, EA app or the original CD).
 
@@ -86,7 +86,7 @@ These changes reach single player too.
 
 | | CorsixTH 0.70.3 | OpenTH |
 |---|---|---|
-| Windows | Installer or zip | 64-bit zip |
+| Windows | Installer or zip | 64-bit zip; `OpenTH.exe` is signed |
 | Linux | AppImage | tar.gz for Ubuntu 24.04, Linux Mint 22 or newer (x86_64) |
 | macOS | DMG | Zip for Apple Silicon (M1 or later), macOS 26 or newer, signed and notarized by Apple |
 | Intel Macs, 32-bit systems | | Not yet |

@@ -2,11 +2,11 @@ Up to 8 players play one game together over the internet: people, and bots for t
 
 ## 1. Connect to a server
 
-Main menu, **Multiplayer** (on the professor's menu: the skull's eyes). Click a server's button: **EU1** and **US1** run the stable release, **EU2** the newest test build. Type your name and click **Connect**. The **Discord** button opens OpenTH's Discord, where players arrange games.
+Main menu, **Multiplayer** (on the professor's menu: the skull's eyes). Click a server's button: **EU1** and **US1** run the stable release, **EU2** the newest test build. Type your name and click **Connect**. The **Discord** button, and the line "Looking for people to play with? Join our Discord!" under the server buttons, open OpenTH's Discord, where players arrange games.
 
 If your game is another version than the server's, click **Get the server's version of the game**: it downloads that version, restarts and connects again by itself. If you already have that version from an earlier download, the game switches to it by itself.
 
-![The Multiplayer window: Discord, the server buttons EU1, US1 and EU2, your name, Connect; a tips box beside it](images/connect-tips.png)
+![The Multiplayer window: Discord, the server buttons EU1, US1 and EU2, your name, the line to Discord, Connect; a tips box beside it](images/connect-tips.png)
 
 ## 2. Join a room or start a new game
 
